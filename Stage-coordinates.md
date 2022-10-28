@@ -17,7 +17,7 @@ At the following location the CZI contains information which refer to the stage-
 ##subblock-metadata
 
 In the metadata of a subblock the following information gives information about the stage-coordinate corresponding to the center-pixel of the subblock:
-![image.png](/.attachments/image-f6a1e8cb-da84-4137-8de4-3cbce1fdb53f.png)
+![image](https://user-images.githubusercontent.com/4881321/198544801-e4580316-7c1d-4cef-ba51-223efddf4a15.png)
 Those fields give the stage-coordinate of the center pixel of the subblock in units of µm.
 Notes:
 * This information is not mandatory - there is no guarantee that this piece of information is present with every CZI-document.
