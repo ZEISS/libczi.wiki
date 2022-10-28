@@ -39,7 +39,8 @@ Notes:
 
 # Accessing relevant information with libCZI
 
-As of today, libCZI is not providing a consolidated and abstracted interface to deal with stage-coordinate. The following describes the currently available APIs and procedures relevant here:
+As of today, libCZI is not providing a consolidated and abstracted interface to deal with stage-coordinates. 
+The following describes the currently available APIs and procedures relevant here:
 
 ## get stage-coordinate from subblock metadata
 
