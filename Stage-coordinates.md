@@ -96,6 +96,7 @@ Under the condition that
 a general transformation rule between pixel-coordinates and stage-coordinate can be established.
 
 So, we have this situation:
+
 ![image](https://user-images.githubusercontent.com/4881321/198543993-fbe0e34c-8639-4b96-9d61-bc17a86cce74.png)
 
 
