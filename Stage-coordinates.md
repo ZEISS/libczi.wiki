@@ -22,6 +22,7 @@ In the metadata of a subblock the following information gives information about 
 ![image](https://user-images.githubusercontent.com/4881321/198544801-e4580316-7c1d-4cef-ba51-223efddf4a15.png)
 
 Those fields give the stage-coordinate of the center pixel of the subblock in units of µm.
+
 Notes:
 * This information is not mandatory - there is no guarantee that this piece of information is present with every CZI-document.
 * Only subblocks which originated from a camera-acquisition are expected to contain this information. Especially pyramid-subblocks will not come with this information.
