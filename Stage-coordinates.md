@@ -3,6 +3,7 @@ In this document we describe the role of "stage-coordinates" and how to work wit
 # stage-coordinate system defined
 
 With the term stage-coordinate we refer to the position of the microscope-stage. So, conceptually we can assign a stage-coordinate to every pixel of the document, and this coordinate states "the position the stage has to go to so that the pixel is on the optical axis". The unit of the stage-coordinate system is µm.
+
 ![image](https://user-images.githubusercontent.com/4881321/198543477-491e2acc-36e7-4457-8df8-f60384d80186.png)
 
 Depicted here is the simple case where stage-coordinate system and pixel-coordinate are oriented the same way - i.e. the axes are pointing in the same direction and are parallel.
@@ -19,6 +20,7 @@ At the following location the CZI contains information which refer to the stage-
 In the metadata of a subblock the following information gives information about the stage-coordinate corresponding to the center-pixel of the subblock:
 
 ![image](https://user-images.githubusercontent.com/4881321/198544801-e4580316-7c1d-4cef-ba51-223efddf4a15.png)
+
 Those fields give the stage-coordinate of the center pixel of the subblock in units of µm.
 Notes:
 * This information is not mandatory - there is no guarantee that this piece of information is present with every CZI-document.
