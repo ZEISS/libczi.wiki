@@ -17,6 +17,7 @@ At the following location the CZI contains information which refer to the stage-
 ##subblock-metadata
 
 In the metadata of a subblock the following information gives information about the stage-coordinate corresponding to the center-pixel of the subblock:
+
 ![image](https://user-images.githubusercontent.com/4881321/198544801-e4580316-7c1d-4cef-ba51-223efddf4a15.png)
 Those fields give the stage-coordinate of the center pixel of the subblock in units of µm.
 Notes:
@@ -27,6 +28,7 @@ Notes:
 
 In XML-metadata, at this location information is stored about the theoretical position of the center-point of a scene:
 ![image](https://user-images.githubusercontent.com/4881321/198543654-b8e820e1-eedb-4eb7-be0c-b3b00c17b4b9.png)
+
 Notes:
 * This information is written by the acquisition in advance, i.e. it is the **theoretical** stage-position of the center of the scene.
 * If e.g. the acquisition is cancelled or the course of acquisition is altered by other means, deviations of this theoretical position are to be expected.
