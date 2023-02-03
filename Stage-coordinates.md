@@ -65,7 +65,7 @@ if (centerposition_node)
     wstring centerposition_element;
     if (centerposition_node->TryGetValue(&centerposition_element))
     {
-         // if successful, then centerposition_element will contain a string like this
+         // if successful, then "centerposition_element" will contain a string like this
          // "2068.246,5983.908" - i.e. two comma separated doubles
      }
 }
